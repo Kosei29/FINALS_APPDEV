@@ -1,0 +1,230 @@
+age,gender,interest,course
+18,M,auditing,Accounting
+28,M,AI,Information Technology
+23,F,policy,Public Administration
+23,M,drawing,Teacher
+27,F,numbers,Accounting
+28,F,networks,Information Technology
+24,M,community,Public Administration
+24,M,books,Teacher
+19,F,finance,Accounting
+21,F,networks,Information Technology
+26,F,planning,Public Administration
+24,M,drawing,Teacher
+19,F,budgeting,Accounting
+22,F,coding,Information Technology
+20,F,management,Public Administration
+21,M,education,Teacher
+25,M,tax,Accounting
+30,M,computers,Information Technology
+25,M,social work,Public Administration
+20,M,books,Teacher
+18,M,bookkeeping,Accounting
+19,F,computers,Information Technology
+29,F,community,Public Administration
+28,F,reading,Teacher
+24,M,spreadsheet,Accounting
+27,M,coding,Information Technology
+18,M,management,Public Administration
+21,F,learning,Teacher
+21,M,spreadsheet,Accounting
+27,M,coding,Information Technology
+26,F,politics,Public Administration
+19,M,reading,Teacher
+30,M,spreadsheet,Accounting
+19,M,networks,Information Technology
+20,F,civic,Public Administration
+30,M,drawing,Teacher
+19,M,spreadsheet,Accounting
+28,M,tech,Information Technology
+21,M,politics,Public Administration
+27,F,learning,Teacher
+26,M,finance,Accounting
+29,M,tech,Information Technology
+28,F,government,Public Administration
+19,M,reading,Teacher
+19,M,budgeting,Accounting
+25,M,gaming,Information Technology
+27,M,policy,Public Administration
+23,F,children,Teacher
+20,F,calculations,Accounting
+24,M,networks,Information Technology
+24,M,planning,Public Administration
+28,F,teaching,Teacher
+22,M,banking,Accounting
+19,F,gadgets,Information Technology
+22,M,planning,Public Administration
+18,M,books,Teacher
+29,F,budgeting,Accounting
+19,M,tech,Information Technology
+22,M,government,Public Administration
+26,M,books,Teacher
+19,F,budgeting,Accounting
+27,F,security,Information Technology
+22,M,social work,Public Administration
+29,M,mentoring,Teacher
+20,M,calculations,Accounting
+28,F,computers,Information Technology
+28,F,community,Public Administration
+21,M,books,Teacher
+27,F,auditing,Accounting
+25,M,gaming,Information Technology
+20,F,government,Public Administration
+22,M,children,Teacher
+18,F,budgeting,Accounting
+23,M,gaming,Information Technology
+20,F,community,Public Administration
+20,F,education,Teacher
+26,F,numbers,Accounting
+30,F,apps,Information Technology
+22,F,service,Public Administration
+27,F,education,Teacher
+28,F,numbers,Accounting
+26,F,gaming,Information Technology
+23,F,planning,Public Administration
+18,F,mentoring,Teacher
+26,M,banking,Accounting
+27,M,apps,Information Technology
+29,F,planning,Public Administration
+22,M,speaking,Teacher
+30,M,spreadsheet,Accounting
+29,F,gadgets,Information Technology
+27,F,civic,Public Administration
+28,F,mentoring,Teacher
+23,M,finance,Accounting
+29,M,apps,Information Technology
+29,M,politics,Public Administration
+30,M,books,Teacher
+19,M,spreadsheet,Accounting
+29,M,tech,Information Technology
+30,F,social work,Public Administration
+20,M,drawing,Teacher
+20,F,calculations,Accounting
+28,M,coding,Information Technology
+24,M,government,Public Administration
+24,M,mentoring,Teacher
+27,F,numbers,Accounting
+22,M,coding,Information Technology
+27,M,policy,Public Administration
+19,F,children,Teacher
+20,M,spreadsheet,Accounting
+20,F,coding,Information Technology
+21,F,policy,Public Administration
+25,F,speaking,Teacher
+26,M,banking,Accounting
+20,F,tech,Information Technology
+25,F,social work,Public Administration
+21,M,education,Teacher
+23,M,bookkeeping,Accounting
+24,M,security,Information Technology
+24,M,politics,Public Administration
+26,M,learning,Teacher
+21,M,tax,Accounting
+21,F,gaming,Information Technology
+30,M,service,Public Administration
+24,M,teaching,Teacher
+20,F,budgeting,Accounting
+30,F,software,Information Technology
+22,F,leadership,Public Administration
+27,M,teaching,Teacher
+23,F,spreadsheet,Accounting
+18,M,software,Information Technology
+24,M,politics,Public Administration
+30,F,mentoring,Teacher
+23,M,auditing,Accounting
+27,F,software,Information Technology
+22,F,planning,Public Administration
+26,M,children,Teacher
+23,M,bookkeeping,Accounting
+30,F,networks,Information Technology
+30,F,leadership,Public Administration
+25,M,learning,Teacher
+18,M,numbers,Accounting
+22,F,security,Information Technology
+27,M,leadership,Public Administration
+24,F,learning,Teacher
+30,F,finance,Accounting
+30,M,security,Information Technology
+25,M,leadership,Public Administration
+25,F,reading,Teacher
+21,F,spreadsheet,Accounting
+27,F,coding,Information Technology
+18,F,community,Public Administration
+18,F,education,Teacher
+22,M,calculations,Accounting
+26,M,gadgets,Information Technology
+29,F,politics,Public Administration
+28,M,learning,Teacher
+30,F,spreadsheet,Accounting
+30,F,software,Information Technology
+27,F,management,Public Administration
+25,M,children,Teacher
+18,M,money,Accounting
+27,M,computers,Information Technology
+19,M,social work,Public Administration
+28,M,teaching,Teacher
+18,F,money,Accounting
+26,M,apps,Information Technology
+19,M,civic,Public Administration
+23,M,children,Teacher
+20,F,spreadsheet,Accounting
+26,F,tech,Information Technology
+27,M,community,Public Administration
+29,F,children,Teacher
+29,F,calculations,Accounting
+25,F,security,Information Technology
+23,M,management,Public Administration
+21,F,speaking,Teacher
+26,M,auditing,Accounting
+18,M,software,Information Technology
+22,F,community,Public Administration
+19,F,learning,Teacher
+19,F,banking,Accounting
+27,M,tech,Information Technology
+20,M,politics,Public Administration
+22,M,drawing,Teacher
+28,M,calculations,Accounting
+27,F,networks,Information Technology
+28,M,management,Public Administration
+19,M,reading,Teacher
+20,F,calculations,Accounting
+19,F,tech,Information Technology
+25,M,social work,Public Administration
+23,F,drawing,Teacher
+20,M,spreadsheet,Accounting
+19,F,apps,Information Technology
+26,M,policy,Public Administration
+23,M,books,Teacher
+30,M,finance,Accounting
+18,F,coding,Information Technology
+22,F,service,Public Administration
+28,F,children,Teacher
+23,M,gaming,Information Technology
+21,F,health,Nursing
+25,M,programming,Computer Science
+22,F,design,Multimedia Arts
+20,M,networks,Information Technology
+19,F,drawing,Multimedia Arts
+18,M,programming,Computer Science
+19,F,design,Multimedia Arts
+24,M,technology,Information Technology
+22,F,health,Nursing
+20,M,programming,Computer Science
+18,F,design,Multimedia Arts
+19,M,networks,Information Technology
+21,F,health,Nursing
+18,M,programming,Computer Science
+20,F,design,Multimedia Arts
+22,M,technology,Information Technology
+21,F,health,Nursing
+18,M,programming,Computer Science
+19,F,design,Multimedia Arts
+18,M,networks,Information Technology
+19,F,health,Nursing
+18,M,programming,Computer Science
+19,F,design,Multimedia Arts
+20,M,technology,Information Technology
+21,F,health,Nursing
+18,M,programming,Computer Science
+19,F,design,Multimedia Arts
+18,M,networks,Information Technology
